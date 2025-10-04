@@ -1,0 +1,181 @@
+*{
+    font-family: 'Montserrat', sans-serif ;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    margin: 44px 0 144px 76px;
+}
+
+.link-header{
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 29px;
+    color: #989d9d;
+    cursor: pointer;
+    margin-right: 23px;
+}
+
+.button-header{
+    background-color: #665ae1;
+    border-radius: 20.5px;
+    width: 130px;
+    height: 40px;
+    border: none;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 29px;
+    color: white;
+    cursor: pointer;
+}
+
+.logo-image{
+    width: 568px;
+    height: 500px;
+    margin-left: 125px;
+    display: inline-block;
+}
+
+section{
+    display: inline-block;
+    margin-left: 86px;
+}
+
+h1{
+    font-weight: 900;
+    font-size: 100px;
+    line-height: 71px;
+    color: #989d9d;
+}
+
+h2{
+    font-weight: 508;
+    font-size: 51px;
+    line-height: 71px;
+    color: #515151;
+}
+
+p{
+    font-weight: 408;
+    font-size: 24px;
+    line-height: 29px;
+    color: #848484;
+    width: 515px;
+    margin-top: 32px;
+    margin-bottom: 65px;
+    text-align: justify;
+}
+
+.button-main{
+    background-color: #adff08;
+    border-radius: 30px;
+    width: 239px;
+    height: 64px;
+    border: none;
+    cursor: pointer;
+    filter: drop-shadow(0px 4px 4px rgba(0,0,0,0.25));
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 34px;
+    color: black;
+    margin-bottom: 15px;
+}
+
+@media screen and (max-width: 900px) {
+    header{
+        margin: 20px;
+        display: flex;
+        justify-content: space-between; 
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    .header-links {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .link-header{
+        font-size: 18px;
+        margin: 0px;
+    }
+
+    .button-header {
+        width: 120px;
+        height: 36px;
+        font-size: 18px;
+    }
+    
+    .logo-image {
+        width: 80%;
+        height: auto;
+        margin: 0 auto 30px auto;
+        display: block;
+    }
+
+    selection {
+        display: block;
+        margin: 0 20px;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 48px;
+        line-height: 56px;
+    }
+
+    h2 {
+        font-size: 32px;
+        line-height: 56px;
+    }
+
+    p {
+        font-size: 16px;
+        line-height: 24px;
+        width: auto;
+        margin: 20px 0 40px 0;
+        text-align: center;
+    }
+
+    .button-main {
+        width: 200px;
+        height: 56px;
+        font-size: 20px;
+        line-height: 28px;
+        margin: 0 auto 15px auto;
+        display: block;
+    }
+}
+
+
+@media screen and (max-width: 480px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .header-links {
+        justify-content: center;
+        width:  100%;
+    }
+    
+}
+
+h1 {
+    font-size: 36px;
+    line-height: 32px;
+}
+
+h2 {
+    font-size: 24px;
+    line-height: 32px;
+}
+
+.button-main,
+.button-header {
+    width: 100%;
+    max-width: 280px;
+}
